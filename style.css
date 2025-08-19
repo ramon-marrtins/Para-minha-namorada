@@ -1,0 +1,47 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff0f5;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #333;
+}
+img{
+    padding: 12px;
+    height: 300px;
+}
+header {
+    background-color: #ff69b4;
+    color: white;
+    padding: 20px;
+}
+
+.hero {
+    padding: 30px 20px;
+}
+
+.hero .foto {
+    max-width: 300px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.mensagem {
+    background-color: #fff;
+    padding: 30px 20px;
+    margin: 30px 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.final {
+    font-style: italic;
+    margin-bottom: 40px;
+}
+
+footer {
+    background-color: #ff69b4;
+    color: white;
+    padding: 10px;
+}
